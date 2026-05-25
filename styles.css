@@ -42,6 +42,9 @@ body {
    * the content on the page isn't larger than 960px and
    * this div is centered if the browser is larger tahn 960px.
    */
+  max-width: 960px;
+  margin: 0 auto;
+  padding: var(--m);
 }
 
 .avatarContainer {
@@ -66,10 +69,14 @@ body {
   /* TODO: Change the size and weight of the font so it feels
    * important!
    */
+  font-size: 32px;
+  font-weight: 600;
 }
 
 .line {
   /* TODO: Change the color of the line so that it's less weighty */
+  border: 0;
+  border-top: 1px solid var(--grey);
 }
 
 .subContainer {
@@ -82,10 +89,13 @@ body {
    * subContainers...
    * https://developer.mozilla.org/en-US/docs/Web/CSS/Adjacent_sibling_combinator
    */
+  margin-left: var(--m);
 }
 
 .subTitle {
   /* TODO: Change the size and weight of the font so it feels
    * important! Optionally add some margin.
    */
+  font-size: 24px;
+  font-weight: 600;
 }
